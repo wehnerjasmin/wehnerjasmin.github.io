@@ -38,7 +38,7 @@ author_profile: true
 
    </details>
    
-5. **Asymmetric Consumer Responses to Competing Sustainability Attributes of Innovation**  
+5. **Asymmetric Consumer Responses to an Innovation with Competing Environmental Attributes: Evidence from a Framed Field Experiment**  
    With Tongzhe Li, Wendong Zhang, and Jingyi Tong. Pre-Registration: [Pre-Registration July 7, 2025](https://doi.org/10.1257/rct.16264-1.0) *Under review*.
 
    <details>
