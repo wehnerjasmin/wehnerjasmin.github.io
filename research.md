@@ -10,14 +10,7 @@ author_profile: true
 
    <details>
      <summary>Abstract</summary>
-     Digester revenue rises with herd size, which has fueled a debate on whether digester support encourages herd expansion. We examine whether expansion makes a digester more attractive
-to U.S. dairy farmers and how farm size, digester experience, and developer ownership shape the compensation farmers require for a new digester. We elicit the willingness to accept a di-
-gester contract with a double bounded contingent valuation design, based on survey evidence with 512 decisions from 256 U.S. dairy farmers. We find no significant decrease in the required
-compensation per cow under a 20 percent expansion. Farmers with and without digester experience require similar compensation at the same farm size, at $215 and $229 per cow and year
-for 2,000 milk cows, or $1,840 and $1,960 per cow in net present value. This compensation exceeds the reported net revenue of about $150 per cow and year. Our results indicate that
-developer ownership could lower the required compensation on smaller farms, while developers focus on large farms currently. Farmers reject digesters mostly because of missing time, labor,
-and knowledge and regulatory concerns. Our results provide no evidence that digester support makes a moderate expansion more attractive. Technical assistance, regulatory certainty, and
-developer arrangements tailored for smaller farms could complement payments.
+     Digester revenue rises with herd size, which has fueled a debate on whether digester support encourages herd expansion. We examine whether expansion makes a digester more attractive to U.S. dairy farmers and how farm size, digester experience, and developer ownership shape the compensation farmers require for a new digester. We elicit the willingness to accept a digester contract with a double bounded contingent valuation design, based on survey evidence with 512 decisions from 256 U.S. dairy farmers. We find no significant decrease in the required compensation per cow under a 20 percent expansion. Farmers with and without digester experience require similar compensation at the same farm size, at $215 and $229 per cow and year for 2,000 milk cows, or $1,840 and $1,960 per cow in net present value. This compensation exceeds the reported net revenue of about $150 per cow and year. Our results indicate that developer ownership could lower the required compensation on smaller farms, while developers focus on large farms currently. Farmers reject digesters mostly because of missing time, labor, and knowledge and regulatory concerns. Our results provide no evidence that digester support makes a moderate expansion more attractive. Technical assistance, regulatory certainty, and developer arrangements tailored for smaller farms could complement payments.
    </details>
 
 2. **Do Dairy Digesters Reduce Methane Emissions? Evidence from Airborne Remote Sensing**  
