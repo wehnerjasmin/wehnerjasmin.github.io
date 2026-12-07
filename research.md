@@ -5,12 +5,19 @@ permalink: /research/
 author_profile: true
 ---
 ## Working Papers
-1. **Do Dairy Digesters Drive Farm Expansion Plans? The Role of Developer Ownership**  
+1. **Relation between digester adoption and expansion in the U.S. dairy farm industry**  
    With Chris Wolf and Wendong Zhang. Pre-Registration: [Pre-Registration September 8, 2025](https://doi.org/10.1257/rct.16447-1.0)
 
    <details>
      <summary>Abstract</summary>
-     Dairy cattle represent a significant source of methane emissions. Among all abatement technologies, anaerobic digesters are a central climate adaptation tool for the dairy sector. Beyond the substantial variations in state-level incentive policies towards dairy digesters, management of the digester to a third party increases complexity of the adoption decision for dairy farmers. The objective of this paper is to estimate dairy farmer willingness to accept (WTA) new digester installations and how their risk preferences and digester ownership and management arrangements shape their investment decision. Our findings offer timely and relevant guidance for industry and policymakers on the type and magnitude of necessary incentives for farmers in order to stimulate climate adaptation investments in the U.S. dairy sector. We estimate the double-bounded dichotomous contingent valuation responses following the utility-difference approach outlined by Hanemann (1984). WTA estimates differ markedly across ownership models. Farmers require substantially higher compensation under farm ownership than under developer arrangements because they assume the full set of operational responsibilities and risks, including uncertain performance, technology learning, and ongoing management demands. Under a developer-owned model, mean WTA is $364 per cow annually (95% CI: $314–$406), rising slightly to $373 (95% CI: $320–$409) when accounting for risk aversion. In contrast, farm-owned systems require much higher compensation, with mean WTA of $869 and $891 when controlling for risk aversion per cow annually (95% CI: $725–$1,005), reflecting the need to cover added operational exposure and management burden. We convert these WTAs to NPVs to benchmark the scale of incentives needed to trigger installation. Despite contracts that appear financially viable on paper, many respondents were unwilling to accept new digester agreements. Producers cited insufficient returns once time, labor, and management demands were considered.
+     Digester revenue rises with herd size, which has fueled a debate on whether digester support encourages herd expansion. We examine whether expansion makes a digester more attractive
+to U.S. dairy farmers and how farm size, digester experience, and developer ownership shape the compensation farmers require for a new digester. We elicit the willingness to accept a di-
+gester contract with a double bounded contingent valuation design, based on survey evidence with 512 decisions from 256 U.S. dairy farmers. We find no significant decrease in the required
+compensation per cow under a 20 percent expansion. Farmers with and without digester experience require similar compensation at the same farm size, at $215 and $229 per cow and year
+for 2,000 milk cows, or $1,840 and $1,960 per cow in net present value. This compensation exceeds the reported net revenue of about $150 per cow and year. Our results indicate that
+developer ownership could lower the required compensation on smaller farms, while developers focus on large farms currently. Farmers reject digesters mostly because of missing time, labor,
+and knowledge and regulatory concerns. Our results provide no evidence that digester support makes a moderate expansion more attractive. Technical assistance, regulatory certainty, and
+developer arrangements tailored for smaller farms could complement payments.
    </details>
 
 2. **Do Dairy Digesters Reduce Methane Emissions? Evidence from Airborne Remote Sensing**  
