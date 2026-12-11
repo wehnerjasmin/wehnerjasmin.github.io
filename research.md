@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 ## Working Papers
-1. **Relation between digester adoption and expansion in the U.S. dairy farm industry**  
+1. **What Return Does It Take? Digester Payments, Farm Size, and Expansion in the U.S. Dairy Industryy**  
    With Chris Wolf and Wendong Zhang. Pre-Registration: [Pre-Registration September 8, 2025](https://doi.org/10.1257/rct.16447-1.0)
 
    <details>
@@ -38,7 +38,7 @@ author_profile: true
 
    </details>
    
-5. **Asymmetric Consumer Responses to an Innovation with Competing Environmental Attributes: Evidence from a Framed Field Experiment**  
+5. **Asymmetric Consumer Responses to an Innovation with Competing Environmental Attributes: Evidence from a Framed Field Experimen**  
    With Tongzhe Li, Wendong Zhang, and Jingyi Tong. Pre-Registration: [Pre-Registration July 7, 2025](https://doi.org/10.1257/rct.16264-1.0) *Under review*.
 
    <details>
